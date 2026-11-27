@@ -1,0 +1,21 @@
+# ===== 인증키·비밀 정보 (절대 GitHub에 올리면 안 됨) =====
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# ===== Claude Code 개인 설정 =====
+.claude/settings.local.json
+
+# ===== 파이썬이 자동으로 만드는 파일 =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== 운영체제·편집기가 만드는 파일 =====
+.DS_Store
+.vscode/
+.idea/
